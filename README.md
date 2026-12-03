@@ -66,5 +66,3 @@ The dashboard includes:
 - Open the Power BI report to explore the dashboards.
 - Run the notebooks to train the churn model and generate predictions.
 ***
-
-If you want, I can also rewrite the **3rd project README** in the same style so all your GitHub repos look consistent and professional.
